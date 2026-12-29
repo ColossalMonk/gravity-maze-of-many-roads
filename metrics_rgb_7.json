@@ -1,0 +1,18 @@
+{
+  "seed": 7,
+  "mode": "rgb",
+  "success": true,
+  "reason": "",
+  "checkpoints": 5,
+  "sim_time": 18.900000000000404,
+  "end_error_mm": 3.9881805591518518,
+  "mean_tracker_error_mm": 0.11173666147848918,
+  "missing_frames": 0,
+  "mean_link_error_mm": 0.0018145414944831565,
+  "max_link_error_mm": 0.004835765287389433,
+  "disturbance": false,
+  "final_board_angles_deg": [
+    -0.8741141397651117,
+    -0.18826061900432026
+  ]
+}

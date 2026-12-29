@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "mode": "replay",
+  "success": false,
+  "reason": "timeout",
+  "checkpoints": 8,
+  "sim_time": 54.9600000000212,
+  "end_error_mm": 81.52360920318675,
+  "mean_tracker_error_mm": 0.0,
+  "missing_frames": 0,
+  "mean_link_error_mm": 0.0023920657078213645,
+  "max_link_error_mm": 0.0051307565888383975,
+  "disturbance": false,
+  "gate_phase": 8.912563017996103,
+  "phase_offset": 6.0,
+  "gate_wait_s": 0.0,
+  "gate_contact_steps": 0,
+  "gate_events": [],
+  "final_board_angles_deg": [
+    0.11013726472254577,
+    -0.8327469068540301
+  ]
+}

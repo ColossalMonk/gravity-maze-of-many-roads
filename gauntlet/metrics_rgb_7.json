@@ -1,0 +1,43 @@
+{
+  "seed": 7,
+  "mode": "rgb",
+  "success": true,
+  "reason": "",
+  "checkpoints": 17,
+  "sim_time": 33.359999999994805,
+  "end_error_mm": 8.409101107062265,
+  "mean_tracker_error_mm": 0.12119363513393247,
+  "missing_frames": 0,
+  "mean_link_error_mm": 0.0021025273819027094,
+  "max_link_error_mm": 0.004886230603603741,
+  "disturbance": false,
+  "gate_phase": 1.3676451553290905,
+  "gate_wait_s": 1.2000000000000006,
+  "gate_contact_steps": 0,
+  "gate_events": [
+    [
+      "opened",
+      3.9599999999997855
+    ],
+    [
+      "closed",
+      10.020000000000016
+    ],
+    [
+      "opened",
+      16.020000000002
+    ],
+    [
+      "closed",
+      22.019999999998674
+    ],
+    [
+      "opened",
+      27.959999999995382
+    ]
+  ],
+  "final_board_angles_deg": [
+    0.1633212994551484,
+    0.062017595535299466
+  ]
+}

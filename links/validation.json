@@ -1,0 +1,42 @@
+{
+  "course_centerline_m": 0.8364693491974431,
+  "terrain_elevation_mm": [
+    20.0,
+    25.0
+  ],
+  "cup_depth_mm": 26,
+  "results": {
+    "run_42.npz": {
+      "local_xyz_mm": [
+        117.93155878111565,
+        86.95390253368814,
+        2.4932720873407406
+      ],
+      "in_recessed_cup": true
+    },
+    "run_7.npz": {
+      "local_xyz_mm": [
+        106.54417848937213,
+        85.76972046003534,
+        2.493684332044724
+      ],
+      "in_recessed_cup": true
+    },
+    "run_91_kick.npz": {
+      "local_xyz_mm": [
+        117.68466061615382,
+        75.72298333437087,
+        2.4949316424703674
+      ],
+      "in_recessed_cup": true
+    },
+    "run_42_phase3.14159.npz": {
+      "local_xyz_mm": [
+        107.77033260085614,
+        86.06941025538804,
+        2.496266570655196
+      ],
+      "in_recessed_cup": true
+    }
+  }
+}

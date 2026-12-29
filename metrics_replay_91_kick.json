@@ -1,0 +1,18 @@
+{
+  "seed": 91,
+  "mode": "replay",
+  "success": false,
+  "reason": "timeout",
+  "checkpoints": 2,
+  "sim_time": 34.979999999996785,
+  "end_error_mm": 44.97926056404188,
+  "mean_tracker_error_mm": 0.0,
+  "missing_frames": 0,
+  "mean_link_error_mm": 0.0028385084443762875,
+  "max_link_error_mm": 0.005738917059841825,
+  "disturbance": true,
+  "final_board_angles_deg": [
+    -0.9394528364591844,
+    -0.21351755260226937
+  ]
+}

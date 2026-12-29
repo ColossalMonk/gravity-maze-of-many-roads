@@ -1,0 +1,56 @@
+{
+  "open": {
+    "cup_local_xyz_mm": [
+      110.71403479785035,
+      86.9304583646781,
+      2.493350759267111
+    ],
+    "physically_in_cup": true,
+    "bridge_initial_mm": 0.014715524908623386,
+    "bridge_final_mm": -0.0036396974459078,
+    "bridge_range_mm": 0.6582423994049497,
+    "upper_gate_final_mm": 31.839392162739884,
+    "lower_gate_final_mm": 43.00311810884182,
+    "contact_latch": "lower_pressure_plate",
+    "replans": 0,
+    "backtracks": 0,
+    "primary_blind_prediction_seconds": 0.48,
+    "drop_mm": 28.324071126700623,
+    "underpass": true
+  },
+  "closed": {
+    "cup_local_xyz_mm": [
+      106.39498952955125,
+      83.38149356638195,
+      2.4970837135507566
+    ],
+    "physically_in_cup": true,
+    "bridge_initial_mm": 46.996051245519304,
+    "bridge_final_mm": 46.990624772922004,
+    "bridge_range_mm": 0.5868868834337584,
+    "upper_gate_final_mm": 31.408144827341985,
+    "lower_gate_final_mm": 43.00882939289065,
+    "contact_latch": "upper_pressure_plate",
+    "replans": 0,
+    "backtracks": 0,
+    "primary_blind_prediction_seconds": 0.6
+  },
+  "change": {
+    "cup_local_xyz_mm": [
+      118.5456509198452,
+      83.4081444694142,
+      2.4572896350034403
+    ],
+    "physically_in_cup": true,
+    "bridge_initial_mm": 0.014715524908623386,
+    "bridge_final_mm": 47.00319527257396,
+    "bridge_range_mm": 55.29954769567492,
+    "upper_gate_final_mm": 31.52811891862371,
+    "lower_gate_final_mm": 42.994258952696214,
+    "contact_latch": "upper_pressure_plate",
+    "replans": 1,
+    "backtracks": 1,
+    "primary_blind_prediction_seconds": 0.24,
+    "actual_north_to_south_reversal_mm": 20.053627344347653
+  }
+}

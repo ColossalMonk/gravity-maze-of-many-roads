@@ -1,0 +1,47 @@
+{
+  "seed": 7,
+  "success": true,
+  "reason": "",
+  "checkpoints": 16,
+  "sim_time": 16.320000000001833,
+  "end_error_mm": 8.030214742069738,
+  "final_board_xyz_mm": [
+    106.54264899589455,
+    85.77356960916383,
+    2.493638770527983
+  ],
+  "mean_tracker_error_mm": 0.1344645313494155,
+  "missing_frames": 0,
+  "windmill_hold_s": 0.3,
+  "windmill_contact_steps": 225,
+  "disturbance": false,
+  "initial_rotor_phase": 5.089066695358178,
+  "phase_shift": 0,
+  "bridge_min_ball_z_mm": 30.41092031152951,
+  "gate_events": [
+    [
+      "safe",
+      0.0
+    ],
+    [
+      "blocked",
+      0.3000000000000002
+    ],
+    [
+      "safe",
+      2.939999999999898
+    ],
+    [
+      "blocked",
+      8.219999999999414
+    ],
+    [
+      "safe",
+      10.860000000000296
+    ],
+    [
+      "blocked",
+      16.140000000001933
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "scenario": "open",
+  "success": true,
+  "reason": "",
+  "route": "short",
+  "mode": "short",
+  "checkpoints": 11,
+  "route_nodes": 11,
+  "sim_time": 15.600000000001879,
+  "final_board_xyz_mm": [
+    110.71065463300012,
+    86.94095675578309,
+    2.493395410387909
+  ],
+  "goal_error_mm": 6.366794278401693,
+  "mean_tracker_error_mm": 0.5875701878445282,
+  "missing_frames": 8,
+  "max_blind_seconds": 0.48,
+  "reacquired": 1,
+  "lower_camera_frames": 89,
+  "upper_camera_frames": 0,
+  "replans": 0,
+  "backtracks": 0,
+  "plan_events": [
+    [
+      "shortcut available",
+      7.2599999999994225,
+      [
+        0.050527582159624405,
+        -0.07642077464788732
+      ]
+    ]
+  ],
+  "pressure_contact": "lower_pressure_plate",
+  "pressure_time": 14.40400000000148,
+  "gate_unlocked": true,
+  "lower_enter": true,
+  "underpass": true,
+  "physical_drop_mm": 28.324071126700623,
+  "recoveries": 2,
+  "windmill_contact_steps": 0,
+  "disturbance": false
+}

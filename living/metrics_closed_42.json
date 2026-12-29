@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "scenario": "closed",
+  "success": true,
+  "reason": "",
+  "route": "long",
+  "mode": "long",
+  "checkpoints": 16,
+  "route_nodes": 16,
+  "sim_time": 21.53999999999894,
+  "final_board_xyz_mm": [
+    106.4443438757316,
+    83.42679397416808,
+    2.4962807035006405
+  ],
+  "goal_error_mm": 6.990418886784696,
+  "mean_tracker_error_mm": 0.4109021618944978,
+  "missing_frames": 10,
+  "max_blind_seconds": 0.6,
+  "reacquired": 1,
+  "lower_camera_frames": 0,
+  "upper_camera_frames": 14,
+  "replans": 0,
+  "backtracks": 0,
+  "plan_events": [
+    [
+      "shortcut blocked / long route",
+      7.319999999999416,
+      [
+        0.05243634259259258,
+        -0.08035474537037038
+      ]
+    ]
+  ],
+  "pressure_contact": "upper_pressure_plate",
+  "pressure_time": 19.89599999999985,
+  "gate_unlocked": true,
+  "lower_enter": false,
+  "underpass": false,
+  "physical_drop_mm": 0.0,
+  "recoveries": 1,
+  "windmill_contact_steps": 0,
+  "disturbance": false
+}

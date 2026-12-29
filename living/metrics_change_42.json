@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "scenario": "change",
+  "success": true,
+  "reason": "",
+  "route": "long",
+  "mode": "long",
+  "checkpoints": 16,
+  "route_nodes": 16,
+  "sim_time": 27.47999999999565,
+  "final_board_xyz_mm": [
+    118.54782934311514,
+    83.40997814980312,
+    2.4531237618427877
+  ],
+  "goal_error_mm": 6.048669696954679,
+  "mean_tracker_error_mm": 0.45051059015117023,
+  "missing_frames": 7,
+  "max_blind_seconds": 0.24,
+  "reacquired": 2,
+  "lower_camera_frames": 0,
+  "upper_camera_frames": 0,
+  "replans": 1,
+  "backtracks": 1,
+  "plan_events": [
+    [
+      "shortcut available",
+      7.2599999999994225,
+      [
+        0.050527582159624405,
+        -0.07642077464788732
+      ]
+    ],
+    [
+      "bridge moved / reverse to fork",
+      7.799999999999363,
+      [
+        0.0603219696969697,
+        -0.06780681818181818
+      ]
+    ],
+    [
+      "back at fork / long route",
+      8.039999999999354,
+      [
+        0.052580082742316805,
+        -0.0720800827423168
+      ]
+    ]
+  ],
+  "pressure_contact": "upper_pressure_plate",
+  "pressure_time": 25.885999999996532,
+  "gate_unlocked": true,
+  "lower_enter": false,
+  "underpass": false,
+  "physical_drop_mm": 0.0,
+  "recoveries": 1,
+  "windmill_contact_steps": 0,
+  "disturbance": false
+}
